@@ -1,0 +1,13 @@
+1、必须在https://h5webgame.z13a70.com这个游戏列表有注册用户
+
+2、打开CMD，第一次同时执行三条命令
+cd /Users/zherrrttt/Desktop/321/CGtest/CgTestTools （每次重启，先确定是不是存储的路径，不是需要进入存储路径）
+	npm install          # 首次 clone/下载后执行一次
+	npm run electron     # 之后每次启动用这个
+
+后续进入路径后，只需要执行npm run electron即可打开
+
+提示：
+1、执行npm run electron后提示报错，先执行检查是否安装electron，查询命令ls -la node_modules/electron/dist/
+2、先执行rm -rf node_modules、rm package-lock.json命令清除，在安装electron，安装命令：npm install
+3、查询版本npx electron --version，有版本返回后就可以执行npm run electron
